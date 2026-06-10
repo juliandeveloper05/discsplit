@@ -1,0 +1,42 @@
+# Audio files (no subir discos/tracks al repo)
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.m4a
+*.aac
+*.wma
+*.aiff
+*.ape
+*.wv
+
+# Carpetas de salida generadas por discsplit
+*_tracks/
+*_temas/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
